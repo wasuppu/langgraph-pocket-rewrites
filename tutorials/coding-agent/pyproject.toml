@@ -1,0 +1,13 @@
+[project]
+name = "coding-agent"
+version = "0.1.0"
+description = "AI编程助手——基于LangGraph的智能代码编辑Agent"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph>=0.4.0",
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-deepseek>=1.0.1",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0.0",
+]
